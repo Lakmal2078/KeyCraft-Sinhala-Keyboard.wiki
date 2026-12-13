@@ -3,12 +3,12 @@
 JDK 17, Android SDK Platform 36, Build Tools 36.0.0 සහ Python 3 සකසන්න. SDK එක සොයාගත නොහැකි නම් Android Studio තුළ SDK පිහිටීම සකසන්න.
 
 ```sh
-git clone --recurse-submodules https://github.com/Lakmal2078/KeyCraft-Sinhala-Keyboard.git
+git clone https://github.com/Lakmal2078/KeyCraft-Sinhala-Keyboard.git
 cd KeyCraft-Sinhala-Keyboard
 ./gradlew assembleDebug
 ```
 
-දැනටමත් clone කර ඇත්නම් repo එක තුළ `git submodule update --init --recursive` ධාවනය කර `vendor/cdict` ලබාගන්න.
+ශබ්දකෝෂ කියවීමට භාවිත කරන Java කේතය `srcs/java/juloo/cdict/` තුළ ඇත. මේ සඳහා වෙනම submodule එකක් හෝ Android NDK අවශ්‍ය නැත.
 
 APK ගොනුව ලැබෙන්නේ `build/outputs/apk/debug/KeyCraft-Sinhala-Keyboard-debug.apk` වෙතයි.
 
