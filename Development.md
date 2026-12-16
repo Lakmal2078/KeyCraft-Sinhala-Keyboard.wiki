@@ -26,3 +26,5 @@ python3 scripts/run_sinhala_python_tests.py
 TSV වෙනස සහ ජනනය කළ ගොනු එකම pull request එකට එක් කරන්න.
 
 [සිංහල ආදාන පද්ධතිය](https://github.com/Lakmal2078/KeyCraft-Sinhala-Keyboard/blob/main/docs/SINHALA_ARCHITECTURE.md) · [යෝජනා පරීක්ෂණ](https://github.com/Lakmal2078/KeyCraft-Sinhala-Keyboard/blob/main/docs/SINHALA_TOP3_BENCHMARK.md) · [දායකත්ව උපදෙස්](https://github.com/Lakmal2078/KeyCraft-Sinhala-Keyboard/blob/main/CONTRIBUTING.md)
+
+යතුරු සලකුණු නැවත සෑදීමට පමණක් FontForge ස්ථාපනය කර `./gradlew buildKeyboardFont` ධාවනය කරන්න. සාමාන්‍ය build එක සඳහා font ගොනුව දැනටමත් ඇතුළත් වේ.

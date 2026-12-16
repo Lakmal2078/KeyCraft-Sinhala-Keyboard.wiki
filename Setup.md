@@ -11,3 +11,5 @@
 පෙනුම වෙනස් කිරීමට Theme එක තෝරන්න. යතුරක් ඔබද්දී කම්පනය අවශ්‍ය නම් Haptic feedback සකසන්න. Swipe සහ Space දෙවරක් එබීමෙන් විරාම ලකුණු යෙදීම වෙන වෙනම සක්‍රිය කළ හැක. දෙවැන්න මුලදී අක්‍රියයි.
 
 [ඊළඟට සිංහලෙන් ලියමු](https://github.com/Lakmal2078/KeyCraft-Sinhala-Keyboard/wiki/Typing)
+
+[තේමා සහ යතුරු රටා තෝරන ආකාරය](https://github.com/Lakmal2078/KeyCraft-Sinhala-Keyboard/wiki/Themes)
